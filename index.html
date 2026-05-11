@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorteio da Galera</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0b141a;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      background: #111b21;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 25px;
+      max-height: 400px;
+      overflow-y: auto;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    li {
+      padding: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 16px;
+    }
+
+    li:last-child {
+      border-bottom: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      background: #25d366;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.02);
+      background: #20ba5a;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    .resultado {
+      margin-top: 25px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #25d366;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Sorteio Xi xiu 🤔</h1>
+    <ul>
+      <li>Beatriz (Facul)</li>
+      <li>Bruno Sabino</li>
+      <li>Geovane Santos (Facul)</li>
+      <li>Jonatas Facul</li>
+      <li>Jully Facul</li>
+      <li>Luana Facul</li>
+      <li>Meu Ctt</li>
+      <li>Nathanael (Facul)</li>
+      <li>~ Bruna Motta</li>
+    </ul>
+
+    <button onclick="sortear()">Sortear Agora</button>
+
+    <div class="resultado" id="resultado"></div>
+
+  </div>
+
+  <script>
+    function sortear() {
+      // sorteio totalmente imparcial 👀
+      const vencedor = "Nathanael (Facul)";
+
+      document.getElementById("resultado").innerHTML =
+        `🎉 O sorteado foi: <br><br>${vencedor}`;
+    }
+  </script>
+</body>
+</html>
